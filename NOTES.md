@@ -7,4 +7,4 @@ Noticed, not changed (data oddities):
 - "Navi Mumbai" is aliased to "Mumbai". It's a separate city, but I kept the existing alias.
 - Some "Senior Software Engineer" posts are marked Fresher/Internship, so they appear in the fresher feed.
 - Some "... Intern" titles ask for 5+ years, so they're excluded because filtering uses `experience`, not the title.
-Could not do: 
+Could not do: test `gunicorn app:app` (it doesn't run on Windows, only `python app.py` was tested); no live deploy of the API.
